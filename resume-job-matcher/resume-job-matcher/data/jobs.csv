@@ -1,0 +1,6 @@
+job_id,title,description
+1,Data Scientist,"Build machine learning models in Python and SQL. Experience with pandas, scikit-learn, statistics and A/B testing. Communicate findings with data visualization."
+2,Data Engineer,"Design ETL pipelines using Spark, Airflow and SQL on AWS. Docker and Git required. Python preferred."
+3,Frontend Developer,"Build web interfaces with JavaScript and React. Git and REST APIs. Some design sense."
+4,NLP Engineer,"Develop NLP systems with Python, PyTorch and deep learning. Experience with transformers and Docker."
+5,Business Analyst,"Analyze business data with Excel, SQL and Tableau. Present insights and dashboards to stakeholders."
